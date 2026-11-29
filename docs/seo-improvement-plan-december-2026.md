@@ -117,3 +117,8 @@ The payment gateway comparison has already been expanded with a responsibility m
 **Search-query diagnosis:** the payment gateway page's main query family is consistently around positions 60–96, including 109 impressions for the exact head term at average position 81. This indicates a ranking/competition and authority problem more than a snippet CTR problem. Avoid changing title/meta alone or adding another overlapping article. Next, compare the live US SERP and competing page types before selecting a content change.
 
 No production code or technical settings have been changed. The plan document is the first committed implementation on this isolated branch.
+
+
+## Master content inventory
+
+The full editorial source of truth is now maintained in [Stackwire Media — Master Content Inventory & Editorial Roadmap](./stackwire-content-master-plan.md). It records all 12 existing articles, their current coverage and performance, one-time improvement requirements, the recovered keyword backlog, new Finance & Fintech opportunities, publishing workflow and article-freeze policy. Update that master file when content status or keyword decisions change; do not maintain a separate competing article list here.
