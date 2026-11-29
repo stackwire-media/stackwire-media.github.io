@@ -352,3 +352,20 @@ For each page, record:
 - Older SaaS/AI keyword metrics: earlier research recovered from project conversation context; source labels preserved where recorded.
 - New Finance keyword metrics and priority labels: user-supplied table, 29 November 2026; source note supplied as “Azuqe+4”.
 - Metrics in keyword tables are not treated as verified until checked again for the target country, language and date.
+
+
+## 13. New SaaS & AI keyword shortlist (29 November 2026)
+
+A separate research record preserves the ten user-supplied keywords, volumes, KD values, proposed first five articles, overlap analysis and initial editorial recommendations:
+
+- [SaaS & AI Keyword Shortlist — November 2026](saas-ai-keyword-shortlist-november-2026.md)
+
+The supplied table did not specify the source dataset, geography or date in the message. Do not assume these are US-only or independently verified. Confirm source, country, language and current SERPs before approving briefs.
+
+Initial editorial view:
+- Advance to validation: **How to create an AI agent**, **AI agent frameworks**, **n8n price**, **AI agent vs chatbot**, and **AI agent examples**.
+- Treat **AI agent news** as a recurring editorial operation, not a one-off evergreen article.
+- Narrow or defer **Personal AI assistant**, **Digital transformation solutions**, and **Digital transformation services** until audience and intent are clear.
+- Use **Autonomous AI agents** as a supporting topic unless SERP research proves a distinct intent from the existing AI-agent cluster.
+
+This is a validation queue, not approval to draft or publish. Existing AI agent cost, payments, API cost, SaaS AI pricing and RAG articles must be considered when planning internal links and avoiding overlapping introductions.
