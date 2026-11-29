@@ -369,3 +369,22 @@ Initial editorial view:
 - Use **Autonomous AI agents** as a supporting topic unless SERP research proves a distinct intent from the existing AI-agent cluster.
 
 This is a validation queue, not approval to draft or publish. Existing AI agent cost, payments, API cost, SaaS AI pricing and RAG articles must be considered when planning internal links and avoiding overlapping introductions.
+
+
+## 14. Finance & Fintech SERP validation (29 November 2026)
+
+A dated first-pass public SERP and source review of the five initial Finance & Fintech candidates is saved separately:
+
+- [Finance & Fintech SERP Validation — November 2026](finance-fintech-serp-validation-november-2026.md)
+
+### Decisions from the first-pass review
+- **Advance to brief:** How long does an ACH transfer take; Debt service coverage ratio (DSCR).
+- **Advance conditionally:** Stripe alternatives, only with a neutral, current comparison that distinguishes processors, merchant-of-record services and billing platforms and verifies country eligibility.
+- **Advance as one scoped guide:** Commercial real estate loans, with a carefully sourced, dated rate section if useful.
+- **Hold separate article:** Commercial loan rates. Search intent appears split between general business-loan rates and CRE mortgage rates; resolve the intended audience before deciding whether it belongs in the CRE guide or merits a separate page.
+
+### Research limitations
+- Search volume and KD figures remain user-supplied and have not been independently re-run in a keyword platform.
+- The SERP review is a first-pass search sample, not a complete localized top-10 export. Recheck exact US results and UK relevance before drafting.
+- Official primary sources were identified for ACH and CRE/DSCR topics. Rate claims and provider pricing must be checked again at drafting time.
+- These are research decisions only. No article drafting, content edits or publication are authorized by this research record.
