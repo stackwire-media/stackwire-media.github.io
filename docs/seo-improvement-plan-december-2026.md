@@ -112,4 +112,8 @@ Therefore, do not add duplicate “related articles” blocks. The internal-link
 
 The payment gateway comparison has already been expanded with a responsibility map and contract/integration warning signs. Its weak average position should not trigger a generic rewrite. First compare its search queries and live US SERP against the page's actual sections, then make only evidence-led changes.
 
-**Next implementation step:** complete the technical and SERP checks for the USDC canonical discrepancy and the payment gateway comparison. After that, make the first article edit on the page where the evidence shows a specific gap. No production changes have been made.
+**Technical recheck:** USDC payments remains indexed. Google's last recorded crawl is 19 November 2026 and selected the www clean URL, while the inspected user canonical from that crawl was the apex clean URL. The current repository page declares the www clean URL. This is a stale-crawl discrepancy, not enough evidence for a code or redirect change; recheck after Google recrawls. The payment gateway comparison is indexed with matching www clean canonical and was last crawled 25 November 2026.
+
+**Search-query diagnosis:** the payment gateway page's main query family is consistently around positions 60–96, including 109 impressions for the exact head term at average position 81. This indicates a ranking/competition and authority problem more than a snippet CTR problem. Avoid changing title/meta alone or adding another overlapping article. Next, compare the live US SERP and competing page types before selecting a content change.
+
+No production code or technical settings have been changed. The plan document is the first committed implementation on this isolated branch.
