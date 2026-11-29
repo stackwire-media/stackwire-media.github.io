@@ -102,5 +102,14 @@ Success means a sustained improvement in relevant non-branded impressions, click
 - Validate every factual update against reliable sources.
 - Do not claim an SEO change caused a ranking increase without evidence.
 
-## First implementation
-Start with contextual internal links in the AI agent payments article, then review the change for relevance and link integrity. This is a low-risk, reversible improvement that connects an existing page to the site's related AI cost/pricing cluster without changing its URL or technical configuration.
+## Initial implementation review (29 November 2026)
+The first code review found that the priority articles already contain contextual internal links:
+- AI agent payments links to AI agent cost per task and payment gateway vs processor.
+- AI feature pricing links to AI API costs, AI agent cost per task and RAG vs fine-tuning.
+- Payment gateway vs processor links to payment gateway fees, merchant accounts and processor selection.
+
+Therefore, do not add duplicate “related articles” blocks. The internal-link work should be a quality audit: verify anchor context, destination relevance, reciprocal paths where useful, and whether any important pages are still isolated.
+
+The payment gateway comparison has already been expanded with a responsibility map and contract/integration warning signs. Its weak average position should not trigger a generic rewrite. First compare its search queries and live US SERP against the page's actual sections, then make only evidence-led changes.
+
+**Next implementation step:** complete the technical and SERP checks for the USDC canonical discrepancy and the payment gateway comparison. After that, make the first article edit on the page where the evidence shows a specific gap. No production changes have been made.
