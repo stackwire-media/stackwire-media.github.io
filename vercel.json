@@ -109,6 +109,11 @@
       "source": "/payment-gateway-fees.html",
       "destination": "/payment-gateway-fees/",
       "permanent": true
+    },
+    {
+      "source": "/same-day-ach-processing-times.html",
+      "destination": "/same-day-ach-processing-times/",
+      "permanent": true
     }
   ],
   "rewrites": [
