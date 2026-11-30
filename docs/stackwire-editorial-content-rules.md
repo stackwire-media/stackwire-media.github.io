@@ -234,3 +234,59 @@ For every future content-planning or writing task:
 7. Keep recommendations and drafts separate from production until approval.
 
 **Standing rule:** Stackwire should publish fewer, stronger, clearly differentiated articles rather than many similar pages. Originality, accuracy, reader usefulness, and intent fit come before publishing frequency.
+
+
+---
+
+## 10. Writing quality: human voice, SEO, AEO, and editorial polish
+
+Every published article must meet all four standards together: **originality, human readability, search usefulness, and answer clarity**. None is optional.
+
+### Human writing standard
+- Write like a knowledgeable editor explaining something clearly to an intelligent reader, not like a keyword tool or generic AI assistant.
+- Use natural, varied sentence lengths and specific language. Prefer concrete explanations over filler, inflated claims, clichés, and repetitive transitions.
+- Explain technical terms when they first matter. Do not talk down to the reader.
+- Use a calm, credible voice. Be curious and helpful, not salesy or artificially enthusiastic.
+- Include practical examples, trade-offs, limitations, and realistic scenarios where they genuinely help.
+- Avoid fake personal anecdotes, fake first-hand testing, invented expert quotes, and claims such as “we tested” unless Stackwire actually performed and documented the work.
+- Remove repetition, padded introductions, generic conclusions, and paragraphs that add no new information.
+- Read the draft aloud during editing. If a sentence sounds stiff, formulaic, or unnatural, rewrite it.
+
+### SEO standard
+- Choose one clear primary search intent and a natural primary topic. Use related terms only where they accurately describe the subject.
+- Create a compelling, accurate title and meta description that communicate the page's value without clickbait.
+- Put a concise, direct answer near the beginning, then explain the reasoning and useful detail.
+- Use descriptive H2/H3 headings that help readers navigate. Do not force exact-match keywords into every heading.
+- Cover important subtopics and entities when they are relevant to the reader's question. Do not add sections just to increase keyword density or word count.
+- Add relevant internal links to genuinely complementary Stackwire pages, with natural anchor text.
+- Link out to authoritative sources for claims that need evidence. Use descriptive link text.
+- Use a clean, descriptive URL and appropriate canonical. Avoid creating multiple URLs for the same intent.
+- Optimize images for relevance, quality, file size, descriptive filenames, and useful alt text. Alt text should describe the image, not act as a keyword list.
+- Use structured data only when the page genuinely qualifies and the markup accurately reflects visible content. Never add fake reviews, ratings, authorship, or FAQ content for rich-result manipulation.
+- Do not promise rankings, traffic, featured snippets, or AI citations.
+
+### AEO and answer-engine standard
+- Make the main question and answer easy to identify. State the direct answer clearly before adding nuance.
+- Define important terms in plain language and distinguish concepts that are often confused.
+- Use clear question-led subheadings when they match real reader questions.
+- Present processes as steps, comparisons as fair tables, and calculations with formulas, assumptions, and worked examples when useful.
+- Explain conditions, exceptions, risks, and limits so an extracted answer is not misleading when read out of context.
+- Attribute facts and make dates, jurisdictions, product versions, and regulatory status explicit.
+- Include a concise summary or takeaway only when it helps the reader; do not repeat the introduction.
+- Build topical depth through genuinely connected pages and internal links, not a cluster of thin pages targeting near-identical queries.
+- Write for people first. AEO is clear, accurate, self-contained explanation, not unnatural question stuffing.
+
+### Final editorial quality gate
+Before an article is considered ready, an editor must be able to answer yes to these questions:
+- [ ] Would a real reader find this clear, engaging, and useful without caring about SEO?
+- [ ] Does the article have an original angle, structure, examples, and explanation?
+- [ ] Does it satisfy the intended search query more directly or helpfully than a generic overview?
+- [ ] Are the opening, headings, and key answers easy to scan and understand?
+- [ ] Are all material facts sourced, current, and accurately qualified?
+- [ ] Is every section necessary, with no filler or repetitive AI-style phrasing?
+- [ ] Are SEO elements natural and accurate rather than forced?
+- [ ] Can key answers be understood if surfaced independently by a search or answer engine?
+- [ ] Does the page add something distinct to Stackwire's existing coverage?
+- [ ] Has a human editorial review been completed?
+
+**Definition of done:** An article is not ready merely because it contains keywords, has a high word count, or follows an SEO template. It is ready when it is original, trustworthy, genuinely readable, satisfies a distinct reader need, and is structured so both people and search/answer systems can understand it.
