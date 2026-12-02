@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
 <title id="title">Spot Balance in Crypto</title>
-<desc id="desc">A photograph of a person viewing crypto charts on a smartphone and computer, with the headline Spot Balance in Crypto.</desc>
-<defs><linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#0b1526" stop-opacity=".88"/><stop offset=".42" stop-color="#0b1526" stop-opacity=".55"/><stop offset=".68" stop-color="#0b1526" stop-opacity="0"/></linearGradient></defs>
-<image xlink:href="https://images.pexels.com/photos/24709182/pexels-photo-24709182.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" href="https://images.pexels.com/photos/24709182/pexels-photo-24709182.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" width="1200" height="800" preserveAspectRatio="xMidYMid slice"/>
+<desc id="desc">A clear photograph of a person checking cryptocurrency charts on a smartphone and computer, with the headline Spot Balance in Crypto.</desc>
+<defs><linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#0b1526" stop-opacity=".82"/><stop offset=".42" stop-color="#0b1526" stop-opacity=".36"/><stop offset=".68" stop-color="#0b1526" stop-opacity="0"/></linearGradient></defs>
+<image xlink:href="https://images.pexels.com/photos/24709182/pexels-photo-24709182.jpeg" href="https://images.pexels.com/photos/24709182/pexels-photo-24709182.jpeg" width="1200" height="800" preserveAspectRatio="xMidYMid slice"/>
 <rect width="1200" height="800" fill="url(#shade)"/>
-<text x="76" y="390" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700">Spot Balance</text>
-<text x="76" y="485" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700">in Crypto</text>
-<rect x="78" y="520" width="180" height="10" rx="5" fill="#f5bd3b"/>
+<text x="62" y="385" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700">Spot Balance</text>
+<text x="62" y="485" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700">in Crypto</text>
+<rect x="62" y="520" width="180" height="10" rx="5" fill="#f5bd3b"/>
 </svg>
