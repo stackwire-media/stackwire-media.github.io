@@ -114,6 +114,11 @@
       "source": "/how-long-does-an-ach-transfer-take.html",
       "destination": "/how-long-does-an-ach-transfer-take/",
       "permanent": true
+    },
+    {
+      "source": "/what-is-spot-balance-in-crypto.html",
+      "destination": "/what-is-spot-balance-in-crypto/",
+      "permanent": true
     }
   ],
   "rewrites": [
